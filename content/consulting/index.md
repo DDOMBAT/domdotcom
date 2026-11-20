@@ -5,8 +5,9 @@ aliases = ["/tutoring/"]
 +++
 
 <p class="intro">
-      I help artists, creative studios, and production companies
-      develop and deliver technically complex installations,
+      I help artists, museums, creative studios, 
+      and production companies realise their creative visions by
+      developing and delivering technically complex installations,
       prototypes, and interactive experiences.
 </p>
 
@@ -21,11 +22,12 @@ aliases = ["/tutoring/"]
 
 <div class="consulting-specialties">
   <h2>Focus:</h2>	
+  <p>Exhibit Design<p/>
+  <p>Electronics &amp; Prototyping</p>
+  <p>Lighting Design</p>
   <p>Software Engineering</p>
   <p>Metal Fabrication</p>
   <p>Mechanial Systems</p>
-  <p>Electronics &amp; Prototyping</p>
-  <p>Lighting Design</p>
 </div>
 
 
