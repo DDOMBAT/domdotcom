@@ -2,6 +2,20 @@
 title = "Portfolio"
 description = "A curated selection of projects"
 
+[[resources]]
+src = "ba-iris-van-herpen-frames.jpg"
+[resources.params]
+caption = "Brooklyn Museum frame fab for Iris Van Herpen show"
+alt = "Design/Implementation"
+order = 1
+
+
+[[resources]]
+src = "a-effect--mariiposa.png"
+[resources.params]
+caption = "Effecto Mariposa: Designed and Built in Barcelona 2026"
+alt = "Design/Implementation"
+order = 1
 
 [[resources]]
 src = "bb-louis-vuitton-runway-frick.jpeg"
