@@ -5,7 +5,6 @@ title = 'Contact'
 
 
 <div style="text-align:center">
-  <p> Custom Fabrication with a focus on Electronics, Metal, Lighting, Mechanicals and Software Engineering</p>
   <img src="/images/bellows.jpg" alt="Bellows Assembly" style="max-width:240px;border-radius:6px;margin-bottom:.75rem;">
   
 <p style="margin-top:.75rem">
