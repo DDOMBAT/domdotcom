@@ -27,7 +27,9 @@ aliases = ["/tutoring/"]
   <p>Lighting Design</p>
   <p>Software Engineering</p>
   <p>Metal Fabrication</p>
-  <p>Mechanial Systems</p>
+  <p>Mechanical Systems</p>
+  <p>Laser Cutting</p>
+  <p>3D Modeling</p>
 </div>
 
 
